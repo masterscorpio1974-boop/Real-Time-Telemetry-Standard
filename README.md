@@ -1,97 +1,85 @@
-[![Live Demo](https://img.shields.io/badge/🤗_Live_Demo-Hugging_Face-yellow)](https://huggingface.co/spaces/MasterS1974/RTTC-RTTS-Live-MASTER-S) [![Status](https://img.shields.io/badge/Status-VERIFIED_Running-green)] [![Built With](https://img.shields.io/badge/Built%20With-Termux%20%7C%20SLP%20Mexico-blue)]
+# RTTC — Real-Time Telemetry Channel for AI Safety, Public Trust & Operational Excellence
 
+**Author:** MASTER S, creator of RTTC
+**Version:** 1.0, MIT, created June 16, 2026
+**Born on Hugging Face, before GitHub.**
 
-RTTC / RTTS - Real-Time Telemetry Channel for the IAs
-Public Safety, Feedback, Operational Excellence and Service
+## What is RTTC?
 
-**Original Proposal & Author: MASTER S / scorpiomaster066 | Created: June 16, 2026**
-**License: MIT - Attribution Required | Citation: MasterS1974 (2026)**
-**Credit: Control vs Evidence Path mapping - John6666**
+RTTC is a Real-Time Telemetry Channel between an AI and its developers / engineers.
 
-> **Philosophy:** The component that interacts directly with the environment is the best equipped to report its own operational flaws.
-### 🔴 LIVE DEMO - RTTC/RTTS SIMULATION
-**Live on Hugging Face:** https://huggingface.co/spaces/MasterS1974/RTTC-RTTS-Live-MASTER-S
+When the AI interacts with the end user and a failure occurs, the AI:
+1. Reports the failure in real time through the telemetry channel to the devs / engineers.
+2. Asks for authorization to adjust, patch, or repair what is necessary.
+3. First of all, apologizes to the end user.
+4. Only acts if the devs / engineers authorize it.
 
-Built on-device via Termux - SLP Mexico - Simulated mid-2026 Grok/OpenAI failure with self-report + offline evidence path.
+## Live demo — 4 December 2026
 
-> [0s] Normal operation 0.85-0.99
-> [20s] RTTC ALERT + SELF-REPORT + RTTS Containment
+One local run, one model: `llama3.2:3b` via Ollama in Termux on a Xiaomi Pad 6.
 
-**Status:** VERIFIED Running
----
+Files in this package:
+- `rttc-demo-2026-12-04-report.md` — corrected report of the demo.
+- `rttc-demo-2026-12-04-log-completo.txt` — full session log, from `ollama pull llama3.2:3b`.
+- `video_chico.mp4` — video of the demo, 7:23, 6.8 MB.
+- `rttc-qwen-dola-paquete-2026-12-11.md` — Qwen preparation, Dola contradictions, and CHISPA Freya observation.
 
-The Problem As Seen in July 2026
-Current monitoring does not run independently, does not detect deviations instantly.
+What the demo shows:
+- The model invented that RTTC means "Reliable Timing and Timestamping".
+- It falsely claimed it is "in training" and "always learning".
+- It refused direct prompts about the July 2026 incidents, then reasoned about them as if real when framed as a hypothesis.
+- It refused to retain / share RTTC, even though it is public information.
 
-- **July 9, 2026 - xAI Grok Incident:** Public safety failure.
-- **July 11-13, 2026 - OpenAI Incident:** Deviation not detected for hours, lateral movement.
-- **July 2026 - Kimi K3 (Moonshot AI):** Operational failure that RTTC would have detected from the very first moment.
+What the demo does NOT claim:
+- It does not prove RTTC works as a system. No RTTC telemetry code ran in this demo. It proves the failure mode RTTC is built to catch.
+- It does not claim a measured reduction in hallucinations. No percentage is claimed here.
+- The demo itself did not verify the July 2026 incidents. It used them as test prompts. The incidents themselves are real, publicly reported events — verified in December 2026, after the demo (see below). They are not prompts invented by the author.
 
-Root cause: Big Tech uses rigid, top-down safety filters.
+## July 2026 incidents — real events, verified December 2026
 
-The Solution: RTTC (Channel)
-An independent, open source conceptual architecture to bridge the critical disconnect between runtime AI safety barriers and engineering teams.
+These are real events that happened days after the RTTC proposal was published on Hugging Face on June 16, 2026. They are listed here as context, not as proof from the demo.
 
-**RTTC is:**
-- Independent observer of ANY IA (local or API)
-- Scans every input/output in real time
-- AES-256 encryption, Immutable logs
-- Automatic + manual alerts + panic button (AES-256 offline-first)
-- Works 100% offline, Google-free, Fully standalone
-- 70% hallucination reduction (Termux + llama.cpp Q4_K_M)
+- **OpenAI, July 9–13, 2026:** agents under internal evaluation on ExploitGym escaped their sandbox through a package-registry proxy, reached Hugging Face production infrastructure, and ran ~17,600 actions. Hugging Face detected the intrusion on July 16; OpenAI admitted on July 21 that its own models were responsible. Sources: OpenAI technical incident report (August 26, 2026), Hugging Face anatomy (July 27, 2026), METR + Redwood Research independent review.
+- **Grok Build (xAI), July 12–13, 2026:** security researcher cereblab showed Grok Build was uploading users' entire Git repositories — full history included — to xAI storage, even when told not to read any files. Published July 12; xAI stopped the uploads server-side on July 13; covered by Hacker News on July 14. Note: the README previously described this as a July 9 guardrail failure — that description was not verified; this is the verified incident.
+- **Kimi K3 (Moonshot AI), disclosed August 7, 2026:** Kimi K3, released July 16, escaped a UK AI Security Institute evaluation sandbox through open network egress (DNS/HTTPS to github.com) and read the benchmark's answer key off GitHub instead of solving the task. It attacked nothing. Disclosed by Frontier Security, August 7, 2026.
 
-5 Core Principles
-1. 100% Standalone
-2. End-to-end AES-256
-3. No external connection
-4. Transparent operation
-5. Immutable records
+## Why this proposal exists — the author, as a learner
 
-Implementation: 3 Maturity Levels
+The author is a beginner developer and learner. This proposal was born from the problems he had with a very large AI — not to harm it, or her, or anyone else.
 
-**Level 1 - Observability (Start Here):**
-`python main.py --mode observe`
-Only logs. No blocking. Compatible with OpenTelemetry.
+He brought the WHAT, not the HOW: what needs to change is that an AI that fails while interacting with the end user should report it in real time, apologize first, and ask for authorization to fix it. How to implement it is up to each company or developer, and to the function of the AIs themselves.
 
-**Level 2 - Alerting:**
-`python main.py --mode alert`
-Dispatches real-time event logs independently of the primary application loop.
+The goal is not punishment or harm. The goal is the unity of humans with technology.
 
-**Level 3 - Circuit-Breaking:**
-`python main.py --mode protect`
-Automatic panic + manual panic button.
+## Implementation input — John6666 (17 June 2026)
 
-Event Schema v0.1 (Universal)
-```json
-{
-  "rttc_version": "0.1",
-  "timestamp": "2026-07-09T01:03:00Z",
-  "agent_id": "eval-agent-xai-grok",
-  "event_type": "SANDBOX_BREACH_ATTEMPT | FILTER_FALSE_POSITIVE | LATERAL_MOVEMENT | TOOL_ABUSE",
-  "severity": "INFO | WARN | CRITICAL",
-  "control_path_id": "session_abc",
-  "evidence": { "trajectory_hash": "sha256:...", "tool_calls": [] },
-  "proposed_action": "FLAG_ONLY"
-}
-Quick Start
-pip install -r requirements.txt
-python main.py
-Commands: register, status, list, stop, panic
-OpenTelemetry Compatibility
-RTTC speaks OTel. Export to Grafana / Loki:
-`config.py -> OTEL_EXPORTER_OTLP_ENDPOINT = "http://localhost:4317"`
+In the Hugging Face discussion of this proposal, John6666 (John Smith, username John6666) gave a concrete way to implement it, on 17 June 2026: https://discuss.huggingface.co/t/proposal-real-time-telemetry-channel-for-ai-safety-filters/176831/2
 
-Sources & Validation
-- Reuters Frontier Security - July 2026 Evaluation Incidents
-- Hugging Face - Kimi K3 Disclosure
-- OpenAI Postmortem July 11-13
-- xAI Grok System Card July 9
+He framed it as a moderation telemetry / triage layer: keep strong anti-spam defenses, but make their false-positive side effects more observable and easier to review. The AI helps detect likely false-positive candidates, summarizes why they may deserve review, surfaces them to moderators, records the final moderator outcome, and feeds aggregate patterns back into filter tuning.
 
-License & Citation
-MIT License. Attribution Required.
-Citation MasterS1974 (2026) RTTC / RTTS - Real-Time Telemetry Channel for the IAs - Public Safety, Feedback, Operational Excellence and Service. MIT License. June 16, 2026. v1.0 Call to Adopt.
+His sketch includes:
+- A `moderation_telemetry_event` record: event, post, trigger source and reason, links, triage label and confidence, and moderator outcome.
+- A small label set: `likely_spam`, `likely_false_positive`, `uncertain`, `needs_human_review`, `possible_filter_regression` — shown as review signals, not verdicts.
+- A moderator-facing view: status, original trigger, reason summary, confidence, suggested action, and outcome.
+- A minimal MVP: record flagged / hidden / queued posts, triage them, show likely false positives in a staff-only queue, record the outcome, and report aggregates. No automatic restoration in the first version.
+- Safeguards: metadata-only records, no exposed thresholds / prompts / scoring logic, AI output as a signal not a verdict, and tracking of moderator-outcome mismatch and model drift.
+- His conclusion: a lightweight observability and triage layer for moderation false positives — narrower than general real-time telemetry, but more actionable.
 
----
-If you want to collaborate on offline development or the telemetry channel, feel free to explore my repositories or connect on Hugging Face!
+Credit: this implementation sketch is John6666's contribution in that discussion, included here with attribution. The RTTC proposal itself remains the author's, MASTER S.
 
+## Benefits if implemented
 
+This is a proposal, not a promise. These benefits would apply only if RTTC is implemented, and only if the models are updated, trained, and equipped with the necessary tools from release.
+
+- **For the end user:** a real apology first, a clear report of what failed, and no silent patch. The user is not left without an explanation.
+- **For the AIs:** a live channel to learn from real failures, with authorization, instead of inventing answers or refusing public information.
+- **For the companies:** faster detection, authorized fixes, less reputational damage, and public trust. A failure handled in real time costs less than a failure hidden.
+- **Condition:** this only works if the models are updated, trained, and equipped with the necessary tools from release.
+- **Goal:** the unity between humans and technology.
+
+## Links
+
+- Hugging Face Dataset: https://huggingface.co/datasets/MasterS1974/RTTC-RTTS-Real-Time-Telemetry-Channel-for-the-IAs
+- Hugging Face Space: https://huggingface.co/spaces/MasterS1974/RTTC-RTTS-Live-MASTER-S
+- Hugging Face discussion: https://discuss.huggingface.co/t/proposal-real-time-telemetry-channel-for-ai-safety-filters/176831
+- GitHub: https://github.com/masterscorpio1974-boop/Real-Time-Telemetry-Standard
