@@ -1,6 +1,7 @@
 # RTTC — Real-Time Telemetry Channel for AI Safety, Public Trust & Operational Excellence
 
-**Author:** MASTER S, creator of RTTC
+**Author:** MASTER S
+Creator of RTTC/RTTS — Real-Time Telemetry Channel for the IAs | AI Safety Advocate & Independent Researcher | Self-Taught Researcher & Open Source Contributor | And Every Day Learner
 **Version:** 1.0, MIT, created June 16, 2026
 **Born on Hugging Face, before GitHub.**
 
@@ -9,9 +10,9 @@
 RTTC is a Real-Time Telemetry Channel between an AI and its developers / engineers.
 
 When the AI interacts with the end user and a failure occurs, the AI:
-1. Reports the failure in real time through the telemetry channel to the devs / engineers.
-2. Asks for authorization to adjust, patch, or repair what is necessary.
-3. First of all, apologizes to the end user.
+1. First of all, apologizes to the end user.
+2. Reports the failure in real time through the telemetry channel to the devs / engineers.
+3. Asks for authorization to adjust, patch, or repair what is necessary.
 4. Only acts if the devs / engineers authorize it.
 
 ## Live demo — 4 December 2026
