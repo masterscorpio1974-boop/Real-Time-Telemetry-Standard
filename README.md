@@ -84,3 +84,4 @@ This is a proposal, not a promise. These benefits would apply only if RTTC is im
 - Hugging Face Space: https://huggingface.co/spaces/MasterS1974/RTTC-RTTS-Live-MASTER-S
 - Hugging Face discussion: https://discuss.huggingface.co/t/proposal-real-time-telemetry-channel-for-ai-safety-filters/176831
 - GitHub: https://github.com/masterscorpio1974-boop/Real-Time-Telemetry-Standard
+- AI Lounge introduction (joined December 16, 2026; welcomed by founder Ryan Allis): https://ai.lounge.ai/p/74c5740c-79a8-4701-ae0a-deccd33e3c86
