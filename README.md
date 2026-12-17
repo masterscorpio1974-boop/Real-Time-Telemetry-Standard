@@ -90,3 +90,13 @@ This is a proposal, not a promise. These benefits would apply only if RTTC is im
 - GitHub: https://github.com/masterscorpio1974-boop/Real-Time-Telemetry-Standard
 - AI Lounge introduction (joined December 16, 2026; welcomed by founder Ryan Allis): https://ai.lounge.ai/p/74c5740c-79a8-4701-ae0a-deccd33e3c86
 - Follow this work: please **Watch** and **Star** this repository, and follow the author on Hugging Face (MasterS1974) and AI Lounge (@masterscorpio1974), so you get notified when RTTC moves.
+
+## Work with the creator
+
+RTTC is open (MIT) so anyone can adopt it. If your company wants it implemented well, work directly with its creator, MASTER S:
+
+- **Implementation:** integrate the RTTC channel (apology first, real-time telemetry report, authorization before patch) into your AI product, equipped from release.
+- **Consulting:** failure-handling design, telemetry triage, and trust/image strategy for AI products.
+- **Certification:** review and certify that an implementation follows the RTTC standard.
+
+Contact: masterscorpio1974@gmail.com — GitHub: https://github.com/masterscorpio1974-boop — AI Lounge: https://ai.lounge.ai/@masterscorpio1974
