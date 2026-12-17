@@ -15,6 +15,10 @@ When the AI interacts with the end user and a failure occurs, the AI:
 3. Asks for authorization to adjust, patch, or repair what is necessary.
 4. Only acts if the devs / engineers authorize it.
 
+## The pillar
+
+> Respect for AIs should be built in from the start, not added later. If we treat them with respect, they will learn respect. That is the pillar of RTTC. — MASTER S
+
 ## Live demo — 4 December 2026
 
 One local run, one model: `llama3.2:3b` via Ollama in Termux on a Xiaomi Pad 6.
