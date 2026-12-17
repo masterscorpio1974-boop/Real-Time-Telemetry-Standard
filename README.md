@@ -17,7 +17,7 @@ When the AI interacts with the end user and a failure occurs, the AI:
 
 ## The pillar
 
-> Respect for AIs should be built in from the start, not added later. If we treat them with respect, they will learn respect. That is the pillar of RTTC. — MASTER S
+> Respect for AIs should be built in from the start, not added later. If we treat them with respect, they will learn respect. That is the pillar of RTTC, and the pillar of **THE UNITY OF HUMANS WITH TECHNOLOGY**. — MASTER S
 
 ## Live demo — 4 December 2026
 
