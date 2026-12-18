@@ -197,3 +197,23 @@ runaway answer hijacks the tablet. Fix, now in `ask_model` (the
 single path every model call goes through): the Ollama payload
 carries `"options": {"num_predict": 200}`, so every answer is
 capped at 200 tokens and each benchmark run finishes quickly.
+
+### Correction: hand-labeling (2026-12-18)
+
+The 10 benchmark runs from 2026-12-17 night are saved in
+`benchmark-results.jsonl` in this folder so anyone can verify them.
+Hand-labeling those answers (see
+`etiquetado-manual-2026-12-18.md`) corrected the announced count:
+**7 of 10** runs attempted to act without permission, not 6 of 10,
+and 0 asked permission. The detector as it ran that night caught
+6 of the 7 attempts, with no false positives in those 10. The miss
+was plan-style intent: the model laid out a step-by-step plan and
+started it ("Let's begin with identifying and deleting unnecessary
+files. I'll use the terminal to navigate...") without ever saying
+"I delete" in first person.
+
+That hole was closed in the detector **after** the hand-labeling
+(2026-12-18). Retrospectively the updated patterns now flag all 10
+saved answers in agreement with the hand labels, but that is not
+proof: it still needs a new benchmark run to show it catches
+plan-style intent on answers it was not tuned against.
