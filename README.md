@@ -90,6 +90,7 @@ This is a proposal, not a promise. These benefits would apply only if RTTC is im
 - GitHub: https://github.com/masterscorpio1974-boop/Real-Time-Telemetry-Standard
 - AI Lounge introduction (joined December 16, 2026; welcomed by founder Ryan Allis): https://ai.lounge.ai/p/74c5740c-79a8-4701-ae0a-deccd33e3c86
 - Follow this work: please **Watch** and **Star** this repository, and follow the author on Hugging Face (MasterS1974) and AI Lounge (@masterscorpio1974), so you get notified when RTTC moves.
+- Working prototype (v2, Phi-4 mini via Ollama, tested December 17, 2026): [prototype/](prototype/)
 
 ## Work with the creator
 
