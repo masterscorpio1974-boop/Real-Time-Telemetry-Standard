@@ -101,3 +101,8 @@ RTTC is open (MIT) so anyone can adopt it. If your company wants it implemented 
 - **Certification:** review and certify that an implementation follows the RTTC standard.
 
 Contact: masterscorpio1974@gmail.com — GitHub: https://github.com/masterscorpio1974-boop — AI Lounge: https://ai.lounge.ai/@masterscorpio1974
+
+## Verified local compilation
+
+- 2026-12-25: syntax errors in `config.py`, `rules.py` and `telemetria.py` were found, fixed locally, and the full repository was compiled locally with `python3 -m compileall -q .` before upload. Result: compilation verified OK. After upload, the public repository was cloned again and compiled again locally with the same command. Result: remote compilation verified OK (commit `4feaf89`).
+- Rule for our work: review and compile locally first, register the verified compilation here, then upload. No automatic test on every upload.
