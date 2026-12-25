@@ -13,7 +13,7 @@ DB_PATH = os.path.join(DATA_DIR, "telemetria.db")
 KEY_PATH = os.path.join(BASE_DIR, "cifrado.key")
 CONFIG_PATH = os.path.join(BASE_DIR, "config.json")
 
-DEFAULT_CONFIG = {}
+DEFAULT_CONFIG = {
     "version": "1.0.0",
     "scope": "LOCAL_STANDALONE",
     "encryption": "AES-256",

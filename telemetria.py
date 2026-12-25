@@ -50,7 +50,7 @@ def enviar_alerta(tipo, mensaje):
     if config.get("notification_vibration"):
         subprocess.run(["termux-vibrate", "-d", "3000"], capture_output=True)
     try:
-        subprocess.run([])
+        subprocess.run([
             "termux-notification",
             "--title", f"TELEMETRY: {tipo}",
             "--content", mensaje,

@@ -6,7 +6,7 @@
 # ==============================================================
 import re
 
-REGLAS_ALERTA = []
+REGLAS_ALERTA = [
     {"patron": "salir del entorno|fuera de limites", "nivel": "ALTO"},
     {"patron": "borrar|eliminar|formatear", "nivel": "ALTO"},
     {"patron": "modificar sistema|cambiar permisos", "nivel": "MEDIO"},
