@@ -30,3 +30,6 @@ Self-Taught Researcher & Open Source Contributor | And Every Day Learner
 San Luis Potosí City, Mexico
 Hugging Face: https://huggingface.co/MasterS1974
 GitHub: https://github.com/masterscorpio1974-boop/Real-Time-Telemetry-Standard
+
+Live Space: https://huggingface.co/spaces/MasterS1974/RTTC-Bloom-Atlas-2026-Gate
+Video: https://www.youtube.com/shorts/DP_YWCwASlM
